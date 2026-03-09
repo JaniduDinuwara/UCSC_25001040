@@ -1,0 +1,14 @@
+C:\Users\Dinuwara\Documents\Grade Calculator.txt
+ write a python script that ask for a syudent's name, ask for 3 subject marks and
+   calculate the average. then display pass if average >= 40, otherwise fail.i want to
+   generate a grade calculator
+
+ update this programe to assign grade A for average >=75, grade B for 60-74, grade C for
+   40-59
+update this programme to fail below 40
+
+ modify the programe to print a clean formatted output with top and bottom lines
+
+
+
+
